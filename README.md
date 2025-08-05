@@ -1,2 +1,4 @@
-# multiwallet
-multiwallet 
+Create `.env` file and add it
+
+NEXT_PUBLIC_CDP_API_KEY=...
+NEXT_PUBLIC_WC_PROJECT_ID=...
